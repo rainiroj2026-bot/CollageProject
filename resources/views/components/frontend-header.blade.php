@@ -29,19 +29,23 @@
 
 
                     <nav class="flex gap-5">
-                        <a class="font-semibold text-(--primary)">
+                        <a  href="{{ route('home') }}"
+                            class="font-semibold text-(--primary)">
                             Home
                         </a>
 
-                        <a class="font-semibold text-(--primary)">
+                        <a  href="{{ route('marketplace') }}"
+                            class="font-semibold text-(--primary)">
                             Market place
                         </a>
 
-                        <a class="font-semibold text-(--primary)">
+                        <a  href="{{ route('services') }}"
+                            class="font-semibold text-(--primary)">
                             Services
                         </a>
 
-                        <a class="font-semibold text-(--primary)">
+                        <a  href="{{ route('feed') }}"
+                            class="font-semibold text-(--primary)">
                             Feed
                         </a>
                     </nav>
