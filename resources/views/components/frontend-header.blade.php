@@ -6,7 +6,7 @@
 </head>
 <body>
 
-    <header class="relative sm:sticky top-0 z-50 ">
+    <header class=" ">
         <section  id="first">
 
             <div class="h-30 gap-3 lg:h-20 w-full bg-white justify-between flex ">
@@ -25,56 +25,51 @@
 
                 </div>
 
-                <div class="p-5 px-4 lg:p-5 lg:px-20">
+                <div class="flex-1 min-w-0 items-center justify-center p-2 px-2 sm:flex-none sm:p-5 sm:px-20 lg:flex-none lg:p-5 lg:px-20">
 
-
-                    <nav class="flex p-4 lg:gap-5 gap-5">
-                        <a  href="{{ route('home') }}"
-                            class="font-semibold text-(--primary)">
+                    <nav class="flex flex-row flex-nowrap items-center justify-center gap-3 sm:gap-4 lg:gap-5">
+                        <a href="{{ route('home') }}"
+                        class="font-semibold text-sm lg:text-base whitespace-nowrap text-(--primary) hover:text-(--secondary)">
                             Home
                         </a>
 
-                        <a  href="{{ route('marketplace') }}"
-                            class="font-semibold text-(--primary)">
+                        <a href="{{ route('marketplace') }}"
+                        class="font-semibold text-sm lg:text-base whitespace-nowrap text-(--primary) hover:text-(--secondary)">
                             Market place
                         </a>
 
-                        <a  href="{{ route('services') }}"
-                            class="font-semibold text-(--primary)">
+                        <a href="{{ route('services') }}"
+                        class="font-semibold text-sm lg:text-base whitespace-nowrap text-(--primary) hover:text-(--secondary)">
                             Services
                         </a>
 
-                        <a  href="{{ route('feed') }}"
-                            class="font-semibold text-(--primary)">
+                        <a href="{{ route('feed') }}"
+                        class="font-semibold text-sm lg:text-base whitespace-nowrap text-(--primary) hover:text-(--secondary)">
                             Feed
                         </a>
                     </nav>
 
                 </div>
 
-                <div class="p-5 gap-3 px-5 lg:p-5 lg:px-20 flex lg:gap-3">
+                <div class="p-5 gap-3 px-5 lg:p-5 lg:px-20 flex lg:gap-3 items-center">
 
                     <div>
 
                         <button class="border rounded-md px-2 py-1 lg:px-4 lg:py-1 hover:bg-black hover:text-white text-(--primary) font-semibold  ">
-                            Login
+                            Register
                         </button>
 
                     </div>
 
-                    <div>
 
-                        <button class="bg-(--secondary) border rounded-md px-2 py-1 lg:px-4 lg:py-1 hover:bg-black hover:text-white text-white font-semibold  ">
-                            Join as seller
-                        </button>
-
-                    </div>
 
                 </div>
 
             </div>
 
-            <div  class="h-full w-full lg:h-50 lg:w-full bg-(--primary)">
+
+
+            <div  class="h-full w-full sm:w-full sm:h-full lg:h-full lg:w-full bg-(--primary)">
 
                 <div class="p-5 px-12">
 

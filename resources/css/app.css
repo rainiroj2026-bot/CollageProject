@@ -20,3 +20,31 @@
     height: 400dvh;
 }
 
+
+
+#box1{
+    height: 330px;
+    width: 300px;
+    background-color: white;
+    border-radius: 5%;
+}
+
+#box2{
+    height: 330px;
+    width: 300px;
+    background-color: white;
+    border-radius: 5%;
+}
+
+#box3{
+    height: 330px;
+    width: 300px;
+    background-color: white;
+    border-radius: 5%;
+}
+
+#rectangle{
+    width:1500px;
+    height:450px;
+    background-color: var(--primary);
+}
