@@ -1,13 +1,14 @@
 <x-frontend-layout>
 
-    <section id="home">
+    <section    class="m-3"
+        id="page1">
 
         <div class="flex justify-center items-center m-3 gap-2 lg:m-10  flex-col lg:gap-7"
-            id="page1">
+            id="">
 
             <div class="flex justify-center items-center flex-col">
                 <h3
-                    class="text-xl font-extrabold lg:text-4xl  lg:font-semibold pt-3"
+                    class="text-xl font-extrabold lg:text-4xl  lg:font-semibold py-3 px-3"
                     >
                     WHAT YOU SEARCH FOR ARE ALL IN HERE
                 </h3>
@@ -15,20 +16,20 @@
             </div>
 
             <div
-                class="w-full h-full flex flex-col  justify-center gap-3 items-center ">
+                class="relative w-full h-full flex flex-col  justify-center gap-3 items-center ">
 
                 <div id="rectangle"
-                     class="">
-
+                    class="lg:absolute ">
                 </div>
 
                 <div
-                    class="absolute w-full h-full flex  justify-center gap-6 items-center "
+                    class="z-10 w-full h-full flex justify-center items-center sm:gap-4"
                     >
 
-                    <a href="{{ route('marketplace') }}">
+                    <a href="{{ route('marketplace') }}"
+                        class="lg:relative absolute md:left-14 md:top-3 not-lg:left-7 not-lg:top-23 ">
                         <div id="box1"
-                            class="flex flex-col object-contain border-2">
+                            class=" flex flex-col object-contain border-2">
 
                             <img src="https://th.bing.com/th/id/OIP.yBq418sXGkQdHf2-29sRTgHaEK?w=281&h=180&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3" alt=""
                                 class="object-contain rounded-t-md h-50 p-1 ">
@@ -44,7 +45,8 @@
                         </div>
                     </a>
 
-                    <a href="{{ route('services') }}">
+                    <a href="{{ route('services') }}"
+                        class="lg:relative absolute md:left-64 md:top-3 not-lg:left-7 not-lg:top-23 ">
                         <div id="box2"
                             class="flex flex-col object-contain border-2">
 
@@ -62,7 +64,8 @@
                         </div>
                     </a>
 
-                    <a href="{{ route('feed') }}">
+                    <a href="{{ route('feed') }}"
+                        class="lg:relative absolute md:left-100 md:top-3 not-lg:left-7 not-lg:top-23 ">
                         <div id="box3"
                             class="flex flex-col object-contain border-2">
 
@@ -92,6 +95,10 @@
         <div class="bg-amber-950 h-400">
 
         </div>
+
+    </section>
+
+    <section>
 
     </section>
 

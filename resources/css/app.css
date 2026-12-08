@@ -16,11 +16,33 @@
 
 }
 
-.home{
-    height: 400dvh;
+
+
+#rectangle {
+    height: 400px;
+    width: 100%;
+    background-color: var(--primary);
 }
 
+@media(max-width:640px){
+    #rectangle{
+        width:500px;
+        height:500px;
+    }
+}
 
+@media (min-width: 641px) and (max-width: 1024px) {
+    #rectangle {
+        width: 90%;
+        height: 350px;
+    }
+    #box1, #box2, #box3{
+        width: auto;
+        height: auto;
+        background-color: white;
+        border-radius: 5%;
+    }
+}
 
 #box1{
     height: 330px;
@@ -43,8 +65,4 @@
     border-radius: 5%;
 }
 
-#rectangle{
-    width:1500px;
-    height:450px;
-    background-color: var(--primary);
-}
+

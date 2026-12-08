@@ -7,34 +7,62 @@ gsap.from("h3", {
 
 
 
-var tla = gsap.timeline({
-    scrollTrigger:{
-        trigger: "#page1",
-        scroller: "body",
-        scrub: 3,
-        pin: true,
-        markers:true,
-        start:"top 0%",
-        end: "top -300%"
+var mm = gsap.matchMedia();
+
+mm.add("(min-width:640px)",()=>{
+    var tla = gsap.timeline({
+        scrollTrigger:{
+            trigger:"#page1",
+            scroller:"body",
+            pin:true,
+            scrub:3,
+            start:"top 0%",
+            end:"top -300%"
+        }
+    })
+
+    tla.from("#rectangle",{
+        x:-2000
     }
+    )
+
+    tla.from("#page1 #box1",{
+        x:-800
+    })
+
+    tla.from("#page1 #box2",{
+        x:-900
+    })
+
+    tla.from("#page1 #box3",{
+        x:-1200
+    })
 })
 
-tla.from("#page1 #rectangle",{
-    x:-1500
-})
+mm.add("(max-width:640px)",()=>{
+    var tla = gsap.timeline({
+        scrollTrigger:{
+            trigger:"#page1",
+            scroller:"body",
+            pin:true,
+            scrub:2,
+            start:"top 0%",
+            end:"top -300%"
+        }
+    })
+    tla.from("#rectangle",{
+        x:-500
+    })
 
-tla.from("#page1 #box1", {
-    x:-900
-})
+    tla.from("#page1 #box1",{
+        x:-800
+    })
 
-tla.from("#page1 #box2", {
-    x:-900
-})
+    tla.from("#page1 #box2",{
+        x:-600
+    })
 
-tla.from("#page1 #box3", {
-    x:-1900
-})
-
-tla.from("#page1 #box4", {
-    x:-1900
+    tla.from("#page1 #box3",{
+        x:-800
+    })
 })
