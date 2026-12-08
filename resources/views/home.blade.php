@@ -1,12 +1,11 @@
 <x-frontend-layout>
 
-    <section    class="m-3"
-        id="page1">
+    <section class="w-full" id="page1">
 
-        <div class="flex justify-center items-center m-3 gap-2 lg:m-10  flex-col lg:gap-7"
-            id="">
 
-            <div class="flex justify-center items-center flex-col">
+        <div class="flex justify-center items-center mx-3 gap-2 lg:mx-10 flex-col lg:gap-7">
+
+            <div class="relative flex justify-center items-center flex-col">
                 <h3
                     class="text-xl font-extrabold lg:text-4xl  lg:font-semibold py-3 px-3"
                     >
@@ -16,7 +15,7 @@
             </div>
 
             <div
-                class="relative w-full h-full flex flex-col  justify-center gap-3 items-center ">
+                class=" w-full h-full flex flex-col  justify-center gap-3 items-center ">
 
                 <div id="rectangle"
                     class="lg:absolute ">
@@ -27,7 +26,7 @@
                     >
 
                     <a href="{{ route('marketplace') }}"
-                        class="lg:relative absolute md:left-14 md:top-3 not-lg:left-7 not-lg:top-23 ">
+                        class="not-lg:absolute not-lg:top-23 ">
                         <div id="box1"
                             class=" flex flex-col object-contain border-2">
 
@@ -46,7 +45,7 @@
                     </a>
 
                     <a href="{{ route('services') }}"
-                        class="lg:relative absolute md:left-64 md:top-3 not-lg:left-7 not-lg:top-23 ">
+                        class="not-lg:absolute not-lg:top-23 ">
                         <div id="box2"
                             class="flex flex-col object-contain border-2">
 
@@ -65,7 +64,7 @@
                     </a>
 
                     <a href="{{ route('feed') }}"
-                        class="lg:relative absolute md:left-100 md:top-3 not-lg:left-7 not-lg:top-23 ">
+                        class="not-lg:absolute not-lg:top-23 ">
                         <div id="box3"
                             class="flex flex-col object-contain border-2">
 
@@ -92,7 +91,7 @@
 
         </div>
 
-        <div class="bg-amber-950 h-400">
+        <div class="relative bg-amber-950 h-400 flex">
 
         </div>
 

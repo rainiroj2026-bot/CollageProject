@@ -45,13 +45,13 @@ mm.add("(max-width:640px)",()=>{
             trigger:"#page1",
             scroller:"body",
             pin:true,
-            scrub:2,
+            scrub:4,
             start:"top 0%",
             end:"top -300%"
         }
     })
     tla.from("#rectangle",{
-        x:-500
+        x:-900
     })
 
     tla.from("#page1 #box1",{
@@ -66,3 +66,6 @@ mm.add("(max-width:640px)",()=>{
         x:-800
     })
 })
+
+
+// lg:relative absolute md:left-100 md:top-3 not-sm:left-7 not-sm:top-23
