@@ -16,7 +16,7 @@ mm.add("(min-width:640px)",()=>{
             scroller:"body",
             pin:true,
             scrub:3,
-            start:"top 0%",
+            start:"top 5%",
             end:"top -300%"
         }
     })
@@ -46,7 +46,7 @@ mm.add("(max-width:640px)",()=>{
             scroller:"body",
             pin:true,
             scrub:4,
-            start:"top 0%",
+            start:"top 5%",
             end:"top -300%"
         }
     })

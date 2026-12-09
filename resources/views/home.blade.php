@@ -2,8 +2,7 @@
 
     <section class="w-full" id="page1">
 
-
-        <div class="flex justify-center items-center mx-3 gap-2 lg:mx-10 flex-col lg:gap-7">
+        <div class="flex justify-center items-center mx-3 gap-2 lg:mx-10 flex-col lg:gap-7 p-3">
 
             <div class="relative flex justify-center items-center flex-col">
                 <h3
@@ -26,7 +25,7 @@
                     >
 
                     <a href="{{ route('marketplace') }}"
-                        class="not-lg:absolute not-lg:top-23 ">
+                        class="not-lg:absolute not-lg:top-28 ">
                         <div id="box1"
                             class=" flex flex-col object-contain border-2">
 
@@ -45,7 +44,7 @@
                     </a>
 
                     <a href="{{ route('services') }}"
-                        class="not-lg:absolute not-lg:top-23 ">
+                        class="not-lg:absolute not-lg:top-28 ">
                         <div id="box2"
                             class="flex flex-col object-contain border-2">
 
@@ -64,7 +63,7 @@
                     </a>
 
                     <a href="{{ route('feed') }}"
-                        class="not-lg:absolute not-lg:top-23 ">
+                        class="not-lg:absolute not-lg:top-28 ">
                         <div id="box3"
                             class="flex flex-col object-contain border-2">
 
@@ -82,23 +81,71 @@
                         </div>
                     </a>
 
-
-
                 </div>
+
             </div>
-
-
-
-        </div>
-
-        <div class="relative bg-amber-950 h-400 flex">
 
         </div>
 
     </section>
 
-    <section>
+    <section class="w-full p-12  flex flex-col" id="">
 
+        <div class="p-4 flex flex-col gap-5 object-contain">
+            <h1 class="font-bold text-2xl">
+                Browse by categories
+            </h1>
+
+            <div class="flex not-lg:grid not-lg:grid-cols-3 gap-3">
+                <div class="shadow-lg rounded-md"
+                    id="categorybox">
+                    <h2 class="px-2 font-semibold text-lg">Stay</h2>
+                    <h2 class="px-2 text-sm">Hotels, Homestays,...</h2>
+                </div>
+
+                <div class="shadow-lg rounded-md"
+                    id="categorybox">
+                    <h2 class="px-2 font-semibold text-lg">Stay</h2>
+                    <h2 class="px-2 text-sm">Hotels, Homestays,...</h2>
+                </div>
+
+                <div class="shadow-lg rounded-md"
+                    id="categorybox">
+                    <h2 class="px-2 font-semibold text-lg">Stay</h2>
+                    <h2 class="px-2 text-sm">Hotels, Homestays,...</h2>
+                </div>
+
+                <div class="shadow-lg rounded-md"
+                    id="categorybox">
+                    <h2 class="px-2 font-semibold text-lg">Stay</h2>
+                    <h2 class="px-2 text-sm">Hotels, Homestays,...</h2>
+                </div>
+
+               <div class="shadow-lg rounded-md"
+                    id="categorybox">
+                    <h2 class="px-2 font-semibold text-lg">Stay</h2>
+                    <h2 class="px-2 text-sm">Hotels, Homestays, Homestays </h2>
+                </div>
+
+                <div class="shadow-lg rounded-md"
+                    id="categorybox">
+                    <h2 class="px-2 font-semibold text-lg">Stay</h2>
+                    <h2 class="px-2 text-sm">Hotels, Homestays,...</h2>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="p-4 flex flex-col gap-5 object-contain">
+            <h1 class="font-bold text-2xl">
+                Featured Listings
+            </h1>
+
+            <div class="flex not-lg:grid-cols-2 gap-3">
+
+            </div>
+
+        </div>
     </section>
 
 

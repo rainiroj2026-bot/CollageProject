@@ -174,7 +174,7 @@
                             <path d="M260.6 400.8C229.8 400.8 204.6 392.4 185 375.6C165.8 358.8 156.2 337 156.2 310.2H226.4C226.4 318.2 229.4 324.8 235.4 330C241.4 335.2 249.4 337.8 259.4 337.8C269 337.8 276.8 335 282.8 329.4C289.2 323.8 292.4 316.6 292.4 307.8C292.4 299.8 289.6 293.2 284 288C278.4 282.8 271.2 280.2 262.4 280.2H225.2V218.4H262.4C269.2 218.4 275 216 279.8 211.2C284.6 206.4 287 200.4 287 193.2C287 184.8 284.4 178.2 279.2 173.4C274 168.6 267.4 166.2 259.4 166.2C252.2 166.2 246 168.4 240.8 172.8C236 177.2 233.6 182.8 233.6 189.6H167C167 164.8 175.8 144.6 193.4 129C211 113 233.6 105 261.2 105C288.8 105 311.2 112.2 328.4 126.6C346 141 354.8 160 354.8 183.6C354.8 200.8 350.2 214.8 341 225.6C331.8 236 320 243.2 305.6 247.2C322.8 252 336.4 260.2 346.4 271.8C356.8 283.4 362 298 362 315.6C362 340.4 352.6 360.8 333.8 376.8C315 392.8 290.6 400.8 260.6 400.8Z" stroke="var(--stroke-color)" stroke-width="2.4" mask="url(#path-2-mask)"/>
                             <path d="M52.5357 167.6H27.3357V105.2H120.336V400.2H52.5357V167.6Z" stroke="var(--stroke-color)" stroke-width="2.4" mask="url(#path-2-mask)"/>
                         </g>
-                        
+
                         <g class="mix-blend-color dark:mix-blend-hard-light transition-all delay-400 opacity-100 duration-750 starting:opacity-0 motion-safe:starting:-translate-x-[51px] text-[#F8B803] dark:text-[#391800]">
                             <mask id="path-3-mask" maskUnits="userSpaceOnUse" x="51" y="103" width="338" height="299" fill="black">
                                 <rect fill="white" x="51" y="103" width="338" height="299"/>
@@ -186,7 +186,7 @@
                             <path d="M286.264 400.8C255.464 400.8 230.264 392.4 210.664 375.6C191.464 358.8 181.864 337 181.864 310.2H252.064C252.064 318.2 255.064 324.8 261.064 330C267.064 335.2 275.064 337.8 285.064 337.8C294.664 337.8 302.464 335 308.464 329.4C314.864 323.8 318.064 316.6 318.064 307.8C318.064 299.8 315.264 293.2 309.664 288C304.064 282.8 296.864 280.2 288.064 280.2H250.864V218.4H288.064C294.864 218.4 300.664 216 305.464 211.2C310.264 206.4 312.664 200.4 312.664 193.2C312.664 184.8 310.064 178.2 304.864 173.4C299.664 168.6 293.064 166.2 285.064 166.2C277.864 166.2 271.664 168.4 266.464 172.8C261.664 177.2 259.264 182.8 259.264 189.6H192.664C192.664 164.8 201.464 144.6 219.064 129C236.664 113 259.264 105 286.864 105C314.464 105 336.864 112.2 354.064 126.6C371.664 141 380.464 160 380.464 183.6C380.464 200.8 375.864 214.8 366.664 225.6C357.464 236 345.664 243.2 331.264 247.2C348.464 252 362.064 260.2 372.064 271.8C382.464 283.4 387.664 298 387.664 315.6C387.664 340.4 378.264 360.8 359.464 376.8C340.664 392.8 316.264 400.8 286.264 400.8Z" stroke="var(--stroke-color)" stroke-width="2.4" mask="url(#path-3-mask)"/>
                             <path d="M78.2 167.6H53V105.2H146V400.2H78.2V167.6Z" stroke="var(--stroke-color)" stroke-width="2.4" mask="url(#path-3-mask)"/>
                         </g>
-                        
+
                         <g class="mix-blend-multiply dark:mix-blend-normal transition-all delay-400 opacity-100 duration-750 starting:opacity-0 motion-safe:starting:-translate-x-[78px] text-[#F3BEC7] dark:text-[#733000]">
                             <mask id="path-4-mask" maskUnits="userSpaceOnUse" x="76.6643" y="103" width="338" height="299" fill="black">
                                 <rect fill="white" x="76.6643" y="103" width="338" height="299"/>
@@ -198,7 +198,7 @@
                             <path d="M311.929 400.8C281.129 400.8 255.929 392.4 236.329 375.6C217.129 358.8 207.529 337 207.529 310.2H277.729C277.729 318.2 280.729 324.8 286.729 330C292.729 335.2 300.729 337.8 310.729 337.8C320.329 337.8 328.129 335 334.129 329.4C340.529 323.8 343.729 316.6 343.729 307.8C343.729 299.8 340.929 293.2 335.329 288C329.729 282.8 322.529 280.2 313.729 280.2H276.529V218.4H313.729C320.529 218.4 326.329 216 331.129 211.2C335.929 206.4 338.329 200.4 338.329 193.2C338.329 184.8 335.729 178.2 330.529 173.4C325.329 168.6 318.729 166.2 310.729 166.2C303.529 166.2 297.329 168.4 292.129 172.8C287.329 177.2 284.929 182.8 284.929 189.6H218.329C218.329 164.8 227.129 144.6 244.729 129C262.329 113 284.929 105 312.529 105C340.129 105 362.529 112.2 379.729 126.6C397.329 141 406.129 160 406.129 183.6C406.129 200.8 401.529 214.8 392.329 225.6C383.129 236 371.329 243.2 356.929 247.2C374.129 252 387.729 260.2 397.729 271.8C408.129 283.4 413.329 298 413.329 315.6C413.329 340.4 403.929 360.8 385.129 376.8C366.329 392.8 341.929 400.8 311.929 400.8Z" stroke="var(--stroke-color)" stroke-width="2.4" mask="url(#path-4-mask)"/>
                             <path d="M103.864 167.6H78.6643V105.2H171.664V400.2H103.864V167.6Z" stroke="var(--stroke-color)" stroke-width="2.4" mask="url(#path-4-mask)"/>
                         </g>
-                        
+
                         <g class="mix-blend-hard-light transition-all delay-400 opacity-100 duration-750 starting:opacity-0 motion-safe:starting:-translate-x-[102px] text-[#F3BEC7] dark:text-[#4B0600]">
                             <mask id="path-5-mask" maskUnits="userSpaceOnUse" x="102.329" y="103" width="338" height="299" fill="black">
                                 <rect fill="white" x="102.329" y="103" width="338" height="299"/>
@@ -221,3 +221,233 @@
         @endif
     </body>
 </html>
+
+{{-- !DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Service Network</title>
+
+  <!-- Tailwind (CDN for development) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: "#0B2646",
+            brand: "#C2410C",
+            "brand-soft": "#FDE8DC",
+            page: "#FAF9F5",
+            placeholder: "#DDE2EE",
+          },
+          fontFamily: { sans: ["Inter", "system-ui", "sans-serif"] },
+        },
+      },
+    };
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    /* Move this into style.css if you prefer a separate file */
+    body { font-family: "Inter", system-ui, sans-serif; background: #FAF9F5; color: #0B2646; }
+    .card { background: #fff; border: 1px solid #E8E8EA; border-radius: 16px; }
+    .btn-outline { border: 1px solid #E2E4EA; border-radius: 10px; background: #fff; transition: background .15s; }
+    .btn-outline:hover { background: #F3F4F8; }
+    :focus-visible { outline: 2px solid #C2410C; outline-offset: 2px; }
+  </style>
+</head>
+
+<body>
+  <!-- HEADER goes here (built separately) -->
+
+  <main>
+    <!-- ================= HERO ================= -->
+    <section class="bg-navy text-white">
+      <div class="mx-auto max-w-[1200px] px-6 pt-20 pb-24">
+        <h1 class="max-w-3xl text-4xl font-bold leading-[1.1] tracking-tight sm:text-5xl md:text-[56px]">
+          Find services, shop local, and follow the people behind them.
+        </h1>
+        <p class="mt-5 max-w-xl text-lg text-white/90">
+          One network for trusted providers, sellers and the customers who need them.
+        </p>
+
+        <!-- Search bar -->
+        <form class="mt-8 flex max-w-[860px] flex-col gap-2 rounded-2xl bg-white p-2 sm:flex-row sm:items-center sm:gap-0 sm:p-2.5" role="search">
+          <label class="sr-only" for="q">What are you looking for?</label>
+          <input id="q" type="text" placeholder="What are you looking for?"
+            class="h-12 flex-1 rounded-lg px-4 text-base text-navy placeholder:text-slate-500 focus:outline-none sm:border-r sm:border-slate-200 sm:rounded-none" />
+          <label class="sr-only" for="loc">Location</label>
+          <input id="loc" type="text" placeholder="Location"
+            class="h-12 flex-1 rounded-lg px-4 text-base text-navy placeholder:text-slate-500 focus:outline-none sm:max-w-[260px]" />
+          <button type="submit"
+            class="h-12 rounded-xl bg-brand px-7 text-base font-semibold text-white transition hover:bg-[#a8380a]">
+            Search
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- ================= BROWSE BY CATEGORY ================= -->
+    <section class="mx-auto max-w-[1200px] px-6 pt-16">
+      <h2 class="text-3xl font-semibold tracking-tight">Browse by category</h2>
+
+      <div class="mt-6 grid grid-cols-2 gap-5 md:grid-cols-3 lg:grid-cols-6">
+        <a href="#" class="card block p-5 transition hover:border-navy/30">
+          <h3 class="text-lg font-semibold">Stay</h3>
+          <p class="mt-1 text-sm leading-snug text-slate-500">Hotels, homestays, rooms</p>
+        </a>
+        <a href="#" class="card block p-5 transition hover:border-navy/30">
+          <h3 class="text-lg font-semibold">Vehicle Rental</h3>
+          <p class="mt-1 text-sm leading-snug text-slate-500">Cars, bikes, drivers</p>
+        </a>
+        <a href="#" class="card block p-5 transition hover:border-navy/30">
+          <h3 class="text-lg font-semibold">Offers</h3>
+          <p class="mt-1 text-sm leading-snug text-slate-500">Current deals</p>
+        </a>
+        <a href="#" class="card block p-5 transition hover:border-navy/30">
+          <h3 class="text-lg font-semibold">Attractions</h3>
+          <p class="mt-1 text-sm leading-snug text-slate-500">Places and experiences</p>
+        </a>
+        <a href="#" class="card block p-5 transition hover:border-navy/30">
+          <h3 class="text-lg font-semibold">Packages</h3>
+          <p class="mt-1 text-sm leading-snug text-slate-500">Bundled trips and services</p>
+        </a>
+        <a href="#" class="card block p-5 transition hover:border-navy/30">
+          <h3 class="text-lg font-semibold">Marketplace</h3>
+          <p class="mt-1 text-sm leading-snug text-slate-500">Products from sellers</p>
+        </a>
+      </div>
+    </section>
+
+    <!-- ================= FEATURED LISTINGS ================= -->
+    <section class="mx-auto max-w-[1200px] px-6 pt-16">
+      <div class="flex items-baseline justify-between">
+        <h2 class="text-3xl font-semibold tracking-tight">Featured listings</h2>
+        <a href="#" class="font-semibold text-brand hover:underline">View all</a>
+      </div>
+
+      <div class="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+        <!-- Listing card (repeat) -->
+        <article class="card overflow-hidden">
+          <div class="h-40 bg-placeholder"></div>
+          <div class="p-4">
+            <span class="inline-block rounded-full bg-brand-soft px-3 py-1 text-xs font-medium text-brand">Stay</span>
+            <h3 class="mt-3 font-semibold">[Listing title]</h3>
+            <p class="mt-1 text-sm text-slate-500">[Provider name] · [Location]</p>
+            <p class="mt-3 font-semibold">[PRICE]</p>
+          </div>
+        </article>
+
+        <article class="card overflow-hidden">
+          <div class="h-40 bg-placeholder"></div>
+          <div class="p-4">
+            <span class="inline-block rounded-full bg-brand-soft px-3 py-1 text-xs font-medium text-brand">Vehicle Rental</span>
+            <h3 class="mt-3 font-semibold">[Listing title]</h3>
+            <p class="mt-1 text-sm text-slate-500">[Provider name] · [Location]</p>
+            <p class="mt-3 font-semibold">[PRICE]</p>
+          </div>
+        </article>
+
+        <article class="card overflow-hidden">
+          <div class="h-40 bg-placeholder"></div>
+          <div class="p-4">
+            <span class="inline-block rounded-full bg-brand-soft px-3 py-1 text-xs font-medium text-brand">Packages</span>
+            <h3 class="mt-3 font-semibold">[Listing title]</h3>
+            <p class="mt-1 text-sm text-slate-500">[Provider name] · [Location]</p>
+            <p class="mt-3 font-semibold">[PRICE]</p>
+          </div>
+        </article>
+
+        <article class="card overflow-hidden">
+          <div class="h-40 bg-placeholder"></div>
+          <div class="p-4">
+            <span class="inline-block rounded-full bg-brand-soft px-3 py-1 text-xs font-medium text-brand">Marketplace</span>
+            <h3 class="mt-3 font-semibold">[Product title]</h3>
+            <p class="mt-1 text-sm text-slate-500">[Seller name] · [Location]</p>
+            <p class="mt-3 font-semibold">[PRICE]</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= FROM THE NETWORK ================= -->
+    <section class="mx-auto max-w-[1200px] px-6 pt-16">
+      <h2 class="text-3xl font-semibold tracking-tight">From the network</h2>
+      <p class="mt-1 text-sm text-slate-500">Latest posts from sellers and service providers you can follow.</p>
+
+      <!-- Two columns on desktop: posts + empty slot for "Accounts to follow" -->
+      <div class="mt-6 grid gap-6 lg:grid-cols-[minmax(0,1fr)_380px]">
+        <div class="space-y-6">
+          <!-- Post 1 -->
+          <article class="card p-5">
+            <div class="flex items-center gap-3">
+              <div class="grid h-11 w-11 place-items-center rounded-full bg-navy font-semibold text-white">A</div>
+              <div class="flex-1">
+                <p class="font-semibold leading-tight">[Provider name]</p>
+                <p class="text-sm text-slate-500">Service provider · [time]</p>
+              </div>
+              <button class="btn-outline px-5 py-2.5 text-sm font-medium">Follow</button>
+            </div>
+
+            <p class="mt-4">[Post text from a provider about a new service or offer.]</p>
+            <div class="mt-4 h-72 rounded-xl bg-placeholder md:h-[270px]"></div>
+
+            <div class="mt-4 flex items-center gap-5 text-sm text-slate-500">
+              <button class="hover:text-navy">Like</button>
+              <button class="hover:text-navy">Comment</button>
+              <button class="hover:text-navy">Share</button>
+              <a href="#" class="ml-auto font-semibold text-brand hover:underline">View profile</a>
+            </div>
+          </article>
+
+          <!-- Post 2 -->
+          <article class="card p-5">
+            <div class="flex items-center gap-3">
+              <div class="grid h-11 w-11 place-items-center rounded-full bg-brand font-semibold text-white">B</div>
+              <div class="flex-1">
+                <p class="font-semibold leading-tight">[Seller name]</p>
+                <p class="text-sm text-slate-500">Marketplace seller · [time]</p>
+              </div>
+              <button class="btn-outline px-5 py-2.5 text-sm font-medium">Follow</button>
+            </div>
+
+            <p class="mt-4">[Post text from a seller about a new product.]</p>
+            <div class="mt-4 h-72 rounded-xl bg-placeholder md:h-[270px]"></div>
+
+            <div class="mt-4 flex items-center gap-5 text-sm text-slate-500">
+              <button class="hover:text-navy">Like</button>
+              <button class="hover:text-navy">Comment</button>
+              <button class="hover:text-navy">Share</button>
+              <a href="#" class="ml-auto font-semibold text-brand hover:underline">View profile</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- ACCOUNTS TO FOLLOW goes here (built separately) -->
+        <aside class="hidden lg:block"></aside>
+      </div>
+    </section>
+
+    <!-- ================= SELLER CTA ================= -->
+    <section class="mx-auto max-w-[1200px] px-6 py-16">
+      <div class="flex flex-col gap-5 rounded-2xl bg-brand px-8 py-9 text-white sm:flex-row sm:items-center sm:justify-between">
+        <div>
+          <h2 class="text-2xl font-semibold tracking-tight">Offer a service or sell a product?</h2>
+          <p class="mt-1 text-white/90">Create your account and reach customers on Service Network.</p>
+        </div>
+        <a href="#" class="inline-block rounded-xl bg-white px-6 py-3 text-center font-semibold text-brand transition hover:bg-brand-soft">
+          Join as seller
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER goes here (built separately) -->
+</body>
+</html> --}}
