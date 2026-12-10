@@ -16,33 +16,14 @@
 
 }
 
-
-
-#rectangle {
-    height: 400px;
-    width: 100%;
-    background-color: var(--primary);
-}
-
-@media(max-width:640px){
-    #rectangle{
-        width:900px;
-        height:400px;
-    }
-}
-
-@media (min-width: 641px) and (max-width: 1024px) {
-    #rectangle {
+ #rectangle{
         width: 100%;
-        height: 400px;
+        max-width: 100%;
+        height: 100%;
+        background-color: var(--primary);
     }
-    #box1, #box2, #box3{
-        width: auto;
-        height: auto;
-        background-color: white;
-        border-radius: 5%;
-    }
-}
+
+
 
 #box1{
     height: 330px;
@@ -64,6 +45,8 @@
     background-color: white;
     border-radius: 5%;
 }
+
+
 
 
 #categorybox{
