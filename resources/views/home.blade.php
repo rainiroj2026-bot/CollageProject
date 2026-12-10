@@ -2,7 +2,8 @@
 
     <section class="w-full" id="page1">
 
-        <div class="flex justify-center items-center mx-3 gap-2 lg:mx-10 flex-col lg:gap-7 p-3">
+        <div class="flex justify-center items-center mx-3 gap-2 lg:mx-10 flex-col lg:gap-7 p-3"
+            id="page1">
 
             <div class="relative flex justify-center items-center flex-col">
                 <h3
