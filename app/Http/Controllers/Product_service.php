@@ -13,4 +13,12 @@ class Product_service extends Controller
     public function service() {
         return view('service');
     }
+
+    public function serviceprofile() {
+        return view('serviceprofile');
+    }
+
+    public function sellerprofile() {
+        return view('sellerprofile');
+    }
 }

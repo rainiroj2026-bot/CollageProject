@@ -19,71 +19,75 @@
         <div class="lg:col-span-2 flex flex-col gap-5">
 
             {{-- Post 1: service provider --}}
-            <div class="shadow-lg rounded-md">
-                <div class="flex px-3 justify-between items-center">
-                    <div class="flex items-center gap-2 m-2">
-                        <div class="h-10 w-10 rounded-full bg-(--primary) text-white flex items-center justify-center font-bold">TB</div>
-                        <div>
-                            <h2 class="font-semibold">Temple Bell Boutique Hotel &amp; Spa</h2>
-                            <h2 class="text-sm text-gray-500">Service Provider &middot; 2 hours ago</h2>
+            <a href="{{route('serviceprofile')}}">
+                <div class="shadow-lg rounded-md">
+                    <div class="flex px-3 justify-between items-center">
+                        <div class="flex items-center gap-2 m-2">
+                            <div class="h-10 w-10 rounded-full bg-(--primary) text-white flex items-center justify-center font-bold">TB</div>
+                            <div>
+                                <h2 class="font-semibold">Temple Bell Boutique Hotel &amp; Spa</h2>
+                                <h2 class="text-sm text-gray-500">Service Provider &middot; 2 hours ago</h2>
+                            </div>
+                        </div>
+                        <button type="button" class="border rounded-md px-3 py-1 text-sm font-semibold text-(--primary) hover:text-white hover:bg-black">Follow</button>
+                    </div>
+
+                    <div class="p-3 flex flex-col gap-3">
+                        <h3>
+                            Deluxe Double Room is designed to provide a relaxing &amp; comfortable stay, featuring twin beds
+                            with soft linens &amp; pillows for a restful sleep. A cosy living area with warm lighting offers
+                            the perfect spot to unwind.
+                        </h3>
+                        <div class="h-72 w-full rounded-md bg-gray-200 flex items-center justify-center text-gray-400">
+                            <i class="fa-solid fa-bed text-6xl"></i>
                         </div>
                     </div>
-                    <button type="button" class="border rounded-md px-3 py-1 text-sm font-semibold text-(--primary) hover:text-white hover:bg-black">Follow</button>
-                </div>
 
-                <div class="p-3 flex flex-col gap-3">
-                    <h3>
-                        Deluxe Double Room is designed to provide a relaxing &amp; comfortable stay, featuring twin beds
-                        with soft linens &amp; pillows for a restful sleep. A cosy living area with warm lighting offers
-                        the perfect spot to unwind.
-                    </h3>
-                    <div class="h-72 w-full rounded-md bg-gray-200 flex items-center justify-center text-gray-400">
-                        <i class="fa-solid fa-bed text-6xl"></i>
+                    <div class="flex justify-between items-center px-5 pb-4 text-sm">
+                        <div class="flex gap-5 text-gray-500">
+                            <button type="button" class="hover:text-(--secondary)"><i class="fa-regular fa-heart"></i> Like</button>
+                            <button type="button" class="hover:text-(--secondary)"><i class="fa-regular fa-comment"></i> Comment</button>
+                            <button type="button" class="hover:text-(--secondary)"><i class="fa-solid fa-share"></i> Share</button>
+                        </div>
+                        <a href="#" class="font-semibold text-(--secondary) hover:text-black">View profile</a>
                     </div>
                 </div>
-
-                <div class="flex justify-between items-center px-5 pb-4 text-sm">
-                    <div class="flex gap-5 text-gray-500">
-                        <button type="button" class="hover:text-(--secondary)"><i class="fa-regular fa-heart"></i> Like</button>
-                        <button type="button" class="hover:text-(--secondary)"><i class="fa-regular fa-comment"></i> Comment</button>
-                        <button type="button" class="hover:text-(--secondary)"><i class="fa-solid fa-share"></i> Share</button>
-                    </div>
-                    <a href="#" class="font-semibold text-(--secondary) hover:text-black">View profile</a>
-                </div>
-            </div>
+            </a>
 
             {{-- Post 2: marketplace seller --}}
-            <div class="shadow-lg rounded-md">
-                <div class="flex px-3 justify-between items-center">
-                    <div class="flex items-center gap-2 m-2">
-                        <div class="h-10 w-10 rounded-full bg-(--secondary) text-white flex items-center justify-center font-bold">TH</div>
-                        <div>
-                            <h2 class="font-semibold">Tech Hub Nepal</h2>
-                            <h2 class="text-sm text-gray-500">Marketplace seller &middot; 5 hours ago</h2>
+            <a href="{{route('sellerprofile')}}">
+                <div class="shadow-lg rounded-md">
+                    <div class="flex px-3 justify-between items-center">
+                        <div class="flex items-center gap-2 m-2">
+                            <div class="h-10 w-10 rounded-full bg-(--secondary) text-white flex items-center justify-center font-bold">TH</div>
+                            <div>
+                                <h2 class="font-semibold">Tech Hub Nepal</h2>
+                                <h2 class="text-sm text-gray-500">Marketplace seller &middot; 5 hours ago</h2>
+                            </div>
+                        </div>
+                        <button type="button" class="border rounded-md px-3 py-1 text-sm font-semibold text-(--primary) hover:text-white hover:bg-black">Follow</button>
+                    </div>
+
+                    <div class="p-3 flex flex-col gap-3">
+                        <h3>
+                            New arrival: Wireless Earbuds Pro with noise cancellation and up to 24 hours of playback with
+                            the charging case. Now available for NRP 4,990.
+                        </h3>
+                        <div class="h-72 w-full rounded-md bg-gray-200 flex items-center justify-center text-gray-400">
+                            <i class="fa-solid fa-headphones text-6xl"></i>
                         </div>
                     </div>
-                    <button type="button" class="border rounded-md px-3 py-1 text-sm font-semibold text-(--primary) hover:text-white hover:bg-black">Follow</button>
-                </div>
 
-                <div class="p-3 flex flex-col gap-3">
-                    <h3>
-                        New arrival: Wireless Earbuds Pro with noise cancellation and up to 24 hours of playback with
-                        the charging case. Now available for NRP 4,990.
-                    </h3>
-                    <div class="h-72 w-full rounded-md bg-gray-200 flex items-center justify-center text-gray-400">
-                        <i class="fa-solid fa-headphones text-6xl"></i>
+                    <div class="flex justify-between items-center px-5 pb-4 text-sm">
+                        <div class="flex gap-5 text-gray-500">
+                            <button type="button" class="hover:text-(--secondary)"><i class="fa-regular fa-heart"></i> Like</button>
+                            <button type="button" class="hover:text-(--secondary)"><i class="fa-regular fa-comment"></i> Comment</button>
+                            <button type="button" class="hover:text-(--secondary)"><i class="fa-solid fa-share"></i> Share</button>
+                        </div>
+                        <a href="#" class="font-semibold text-(--secondary) hover:text-black">View profile</a>
                     </div>
                 </div>
-
-                <div class="flex justify-between items-center px-5 pb-4 text-sm">
-                    <div class="flex gap-5 text-gray-500">
-                        <button type="button" class="hover:text-(--secondary)"><i class="fa-regular fa-heart"></i> Like</button>
-                        <button type="button" class="hover:text-(--secondary)"><i class="fa-regular fa-comment"></i> Comment</button>
-                        <button type="button" class="hover:text-(--secondary)"><i class="fa-solid fa-share"></i> Share</button>
-                    </div>
-                    <a href="#" class="font-semibold text-(--secondary) hover:text-black">View profile</a>
-                </div>
-            </div>
+            </a>
 
             {{-- Post 3: marketplace seller --}}
             <div class="shadow-lg rounded-md">

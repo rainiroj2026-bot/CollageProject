@@ -25,3 +25,9 @@ Route::get('/product', [Product_service::class, 'product'])
 
 Route::get('/service', [Product_service::class, 'service'])
     ->name('service');
+
+Route::get('/serviceprofile', [Product_service::class, 'serviceprofile'])
+    ->name('serviceprofile');
+
+Route::get('/sellerprofile', [Product_service::class, ('sellerprofile')])
+    ->name('sellerprofile');
