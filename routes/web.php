@@ -1,6 +1,7 @@
 <?php
 
 use App\Http\Controllers\Navlinkscontroller;
+use App\Http\Controllers\Product_service;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
@@ -18,3 +19,9 @@ Route::get('/services', [Navlinkscontroller::class, 'services'])
 
 Route::get('/feed', [Navlinkscontroller::class, 'feed'])
     ->name('feed');
+
+Route::get('/product', [Product_service::class, 'product'])
+    ->name('product');
+
+Route::get('/service', [Product_service::class, 'service'])
+    ->name('service');

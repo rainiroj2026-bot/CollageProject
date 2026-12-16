@@ -10,37 +10,37 @@
             </h1>
 
             <div class="flex not-lg:grid not-lg:grid-cols-3 gap-3">
-                <div class="shadow-lg rounded-md"
+                <div class="shadow-lg rounded-md hover:scale-102"
                     id="categorybox">
                     <h2 class="px-2 font-semibold text-lg">Stay</h2>
                     <h2 class="px-2 text-sm">Hotels, Homestays,...</h2>
                 </div>
 
-                <div class="shadow-lg rounded-md"
+                <div class="shadow-lg rounded-md hover:scale-102"
                     id="categorybox">
                     <h2 class="px-2 font-semibold text-lg">Stay</h2>
                     <h2 class="px-2 text-sm">Hotels, Homestays,...</h2>
                 </div>
 
-                <div class="shadow-lg rounded-md"
+                <div class="shadow-lg rounded-md hover:scale-102"
                     id="categorybox">
                     <h2 class="px-2 font-semibold text-lg">Stay</h2>
                     <h2 class="px-2 text-sm">Hotels, Homestays,...</h2>
                 </div>
 
-                <div class="shadow-lg rounded-md"
+                <div class="shadow-lg rounded-md hover:scale-102"
                     id="categorybox">
                     <h2 class="px-2 font-semibold text-lg">Stay</h2>
                     <h2 class="px-2 text-sm">Hotels, Homestays,...</h2>
                 </div>
 
-               <div class="shadow-lg rounded-md"
+               <div class="shadow-lg rounded-md hover:scale-102"
                     id="categorybox">
                     <h2 class="px-2 font-semibold text-lg">Stay</h2>
                     <h2 class="px-2 text-sm">Hotels, Homestays, Homestays </h2>
                 </div>
 
-                <div class="shadow-lg rounded-md"
+                <div class="shadow-lg rounded-md hover:scale-102"
                     id="categorybox">
                     <h2 class="px-2 font-semibold text-lg">Stay</h2>
                     <h2 class="px-2 text-sm">Hotels, Homestays,...</h2>
