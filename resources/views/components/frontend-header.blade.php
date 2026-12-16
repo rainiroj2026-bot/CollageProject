@@ -14,13 +14,13 @@
                 <div class="lg:p-5 lg:px-20 flex lg:gap-3 items-center">
 
                     <img
-                        src="{{asset('photos/SNlogo.png')}}"
-                        alt="SN logo"
-                        class="w-12 h-12 p-2 lg:w-12 lg:h-12 object-contain"
+                        src="{{asset('photos/R&N_logo.png')}}"
+                        alt="RN logo"
+                        class="w-14 h-14 p-2 lg:w-16 lg:h-16 object-contain"
                     >
 
                     <h1 class="lg:text-xl font-bold text-(--primary)">
-                        Service Network
+                        Reach Network
                     </h1>
 
                 </div>
