@@ -1,6 +1,55 @@
 {{-- resources/views/services.blade.php --}}
 {{-- Static frontend demo: no controller, no database, no working filters. --}}
 
+@php
+    // ADD OR EDIT SERVICES HERE. Set 'image' to a URL or asset('images/...'); null shows the icon.
+    // Optional keys: 'old_price' (struck-through price), 'badge' + 'badge_style' ('secondary' or 'primary').
+    $services = [
+        [
+            'category' => 'Stay',
+            'name'     => 'Temple Bell Boutique Hotel & Spa',
+            'location' => 'Pokhara',
+            'price'    => 'NRP 8,490',
+            'unit'     => 'night',
+            'old_price'=> 'NRP 10,613',
+            'rating'   => '4.8',
+            'badge'    => '20% off',
+            'badge_style' => 'secondary',
+            'image'    => 'https://cf.bstatic.com/xdata/images/hotel/max1024x768/671180033.jpg?k=8afcdc084d2fd3fc0fe115f8758ad76c45c2becbbc06ae57bbef3de12c2098c8&o=',
+            'icon'     => 'fa-hotel',
+        ],
+        [
+            'category' => 'Vehicle Rental',
+            'name'     => 'Royal Enfield Himalayan 411',
+            'location' => 'Kathmandu',
+            'price'    => 'NRP 2,100',
+            'unit'     => 'day',
+            'rating'   => '4.6',
+            'image'    => 'https://th.bing.com/th/id/OIP.Fzpe2EPimQiQmwpu2MhUIAHaE8?w=275&h=183&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3', // asset('images/himalayan.webp')
+        ],
+        [
+            'category' => 'Attractions',
+            'name'     => 'Sarangkot Sunrise Tour',
+            'location' => 'Pokhara',
+            'price'    => 'NRP 1,800',
+            'unit'     => 'person',
+            'rating'   => '4.9',
+            'image'    => 'https://th.bing.com/th/id/OIP.ttFTzSVNverrcIl465EXSAHaFj?w=230&h=180&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3', // asset('images/sarangkot.webp')
+        ],
+        [
+            'category' => 'Packages',
+            'name'     => 'Chitwan Jungle Safari Package',
+            'location' => 'Chitwan',
+            'price'    => 'NRP 9,500',
+            'unit'     => 'person',
+            'rating'   => '4.7',
+            'badge'    => '3 days',
+            'badge_style' => 'primary',
+            'image'    => 'https://th.bing.com/th/id/OIP.xliz3kz3sJ0zmqz81TpxRAHaE8?w=260&h=180&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3', // asset('images/chitwan.webp')
+        ],
+    ];
+@endphp
+
 <x-frontend-layout>
 
     {{-- Page title --}}
@@ -98,111 +147,62 @@
             </div>
 
             <div class="grid grid-cols-2 xl:grid-cols-3 gap-3">
+                @foreach ($services as $service)
+                    <div class="group flex flex-col w-full rounded-lg shadow-lg bg-white overflow-hidden hover:scale-102 hover:shadow-xl transition duration-300">
 
-                {{-- Stay --}}
-                <div class="flex flex-col p-3 rounded-md gap-3 shadow-lg hover:scale-102 transition-transform duration-300">
-                    <div class="relative h-40 w-full rounded-t-md bg-gray-200 flex items-center justify-center text-gray-400">
-                        <i class="fa-solid fa-hotel text-3xl"></i>
-                        <span class="absolute top-2 left-2 bg-(--secondary) text-white text-xs font-semibold px-2 py-1 rounded-xl">20% off</span>
-                    </div>
-                    <div class="flex flex-col px-3 gap-2">
-                        <span class="bg-[var(--secondary)]/30 px-2 rounded-xl font-bold text-sm self-start text-[var(--secondary)]">Stay</span>
-                        <h2 class="font-bold">Temple Bell Boutique Hotel &amp; Spa</h2>
-                        <h2 class="text-sm">Location: Pokhara</h2>
-                        <div class="flex justify-between items-center">
-                            <h2 class="font-bold">NRP 8,490 <span class="text-sm font-normal text-gray-500">/ night</span></h2>
-                            <span class="text-sm text-gray-500"><i class="fa-solid fa-star text-(--secondary)"></i> 4.8</span>
-                        </div>
-                        <a href="{{route('service')}}" class="text-center border rounded-md px-2 py-1 font-semibold text-(--primary) hover:text-white hover:bg-black">View details</a>
-                    </div>
-                </div>
+                        {{-- Image box: fixed size, image always fills it --}}
+                        <div class="relative h-52 w-full overflow-hidden bg-gray-200 flex items-center justify-center">
+                            @if (!empty($service['image']))
+                                <img src="{{ $service['image'] }}"
+                                    alt="{{ $service['name'] }}"
+                                    class="h-full w-full object-cover group-hover:scale-105 transition-transform duration-500">
+                            @else
+                                <i class="fa-solid {{ $service['icon'] }} text-5xl text-gray-400"></i>
+                            @endif
 
-                {{-- Vehicle Rental --}}
-                <div class="flex flex-col p-3 rounded-md gap-3 shadow-lg hover:scale-102 transition-transform duration-300">
-                    <div class="relative h-40 w-full rounded-t-md bg-gray-200 flex items-center justify-center text-gray-400">
-                        <i class="fa-solid fa-motorcycle text-3xl"></i>
-                    </div>
-                    <div class="flex flex-col px-3 gap-2">
-                        <span class="bg-[var(--secondary)]/30 px-2 rounded-xl font-bold text-sm self-start text-[var(--secondary)]">Vehicle Rental</span>
-                        <h2 class="font-bold">Royal Enfield Himalayan 411</h2>
-                        <h2 class="text-sm">Location: Kathmandu</h2>
-                        <div class="flex justify-between items-center">
-                            <h2 class="font-bold">NRP 3,500 <span class="text-sm font-normal text-gray-500">/ day</span></h2>
-                            <span class="text-sm text-gray-500"><i class="fa-solid fa-star text-(--secondary)"></i> 4.6</span>
-                        </div>
-                        <a href="#" class="text-center border rounded-md px-2 py-1 font-semibold text-(--primary) hover:text-white hover:bg-black">View details</a>
-                    </div>
-                </div>
+                            {{-- Badge (offer, duration, etc.) --}}
+                            @if (!empty($service['badge']))
+                                <span class="absolute top-3 left-3 {{ ($service['badge_style'] ?? 'secondary') === 'primary' ? 'bg-(--primary)' : 'bg-(--secondary)' }} text-white text-xs font-semibold px-2 py-1 rounded-xl shadow">
+                                    {{ $service['badge'] }}
+                                </span>
+                            @endif
 
-                {{-- Attractions --}}
-                <div class="flex flex-col p-3 rounded-md gap-3 shadow-lg hover:scale-102 transition-transform duration-300">
-                    <div class="relative h-40 w-full rounded-t-md bg-gray-200 flex items-center justify-center text-gray-400">
-                        <i class="fa-solid fa-person-hiking text-3xl"></i>
-                    </div>
-                    <div class="flex flex-col px-3 gap-2">
-                        <span class="bg-[var(--secondary)]/30 px-2 rounded-xl font-bold text-sm self-start text-[var(--secondary)]">Attractions</span>
-                        <h2 class="font-bold">Sarangkot Sunrise Tour</h2>
-                        <h2 class="text-sm">Location: Pokhara</h2>
-                        <div class="flex justify-between items-center">
-                            <h2 class="font-bold">NRP 1,800 <span class="text-sm font-normal text-gray-500">/ person</span></h2>
-                            <span class="text-sm text-gray-500"><i class="fa-solid fa-star text-(--secondary)"></i> 4.9</span>
-                        </div>
-                        <a href="#" class="text-center border rounded-md px-2 py-1 font-semibold text-(--primary) hover:text-white hover:bg-black">View details</a>
-                    </div>
-                </div>
+                            {{-- Wishlist --}}
+                            <button type="button" aria-label="Add to wishlist"
+                                    class="absolute top-3 right-3 h-8 w-8 rounded-full bg-white/90 text-(--primary) hover:text-(--secondary) flex items-center justify-center shadow">
+                                <i class="fa-regular fa-heart"></i>
+                            </button>
 
-                {{-- Packages --}}
-                <div class="flex flex-col p-3 rounded-md gap-3 shadow-lg hover:scale-102 transition-transform duration-300">
-                    <div class="relative h-40 w-full rounded-t-md bg-gray-200 flex items-center justify-center text-gray-400">
-                        <i class="fa-solid fa-suitcase-rolling text-3xl"></i>
-                        <span class="absolute top-2 left-2 bg-(--primary) text-white text-xs font-semibold px-2 py-1 rounded-xl">3 days</span>
-                    </div>
-                    <div class="flex flex-col px-3 gap-2">
-                        <span class="bg-[var(--secondary)]/30 px-2 rounded-xl font-bold text-sm self-start text-[var(--secondary)]">Packages</span>
-                        <h2 class="font-bold">Chitwan Jungle Safari Package</h2>
-                        <h2 class="text-sm">Location: Chitwan</h2>
-                        <div class="flex justify-between items-center">
-                            <h2 class="font-bold">NRP 14,500 <span class="text-sm font-normal text-gray-500">/ person</span></h2>
-                            <span class="text-sm text-gray-500"><i class="fa-solid fa-star text-(--secondary)"></i> 4.7</span>
+                            {{-- Rating chip --}}
+                            <span class="absolute bottom-3 left-3 bg-white/90 text-sm font-semibold px-2 py-0.5 rounded-xl shadow">
+                                <i class="fa-solid fa-star text-(--secondary)"></i> {{ $service['rating'] }}
+                            </span>
                         </div>
-                        <a href="#" class="text-center border rounded-md px-2 py-1 font-semibold text-(--primary) hover:text-white hover:bg-black">View details</a>
-                    </div>
-                </div>
 
-                {{-- Offers --}}
-                <div class="flex flex-col p-3 rounded-md gap-3 shadow-lg hover:scale-102 transition-transform duration-300">
-                    <div class="relative h-40 w-full rounded-t-md bg-gray-200 flex items-center justify-center text-gray-400">
-                        <i class="fa-solid fa-tag text-3xl"></i>
-                        <span class="absolute top-2 left-2 bg-(--secondary) text-white text-xs font-semibold px-2 py-1 rounded-xl">Ends Friday</span>
-                    </div>
-                    <div class="flex flex-col px-3 gap-2">
-                        <span class="bg-[var(--secondary)]/30 px-2 rounded-xl font-bold text-sm self-start text-[var(--secondary)]">Offers</span>
-                        <h2 class="font-bold">Weekend Homestay Deal</h2>
-                        <h2 class="text-sm">Location: Dharan</h2>
-                        <div class="flex justify-between items-center">
-                            <h2 class="font-bold">NRP 2,200 <span class="text-sm font-normal text-gray-500">/ night</span></h2>
-                            <span class="text-sm text-gray-500"><i class="fa-solid fa-star text-(--secondary)"></i> 4.5</span>
-                        </div>
-                        <a href="#" class="text-center border rounded-md px-2 py-1 font-semibold text-(--primary) hover:text-white hover:bg-black">View details</a>
-                    </div>
-                </div>
+                        {{-- Details --}}
+                        <div class="flex flex-col gap-2 p-4">
+                            <span class="bg-[var(--secondary)]/30 px-2 rounded-xl font-bold text-sm self-start text-[var(--secondary)]">{{ $service['category'] }}</span>
 
-                {{-- Vehicle Rental --}}
-                <div class="flex flex-col p-3 rounded-md gap-3 shadow-lg hover:scale-102 transition-transform duration-300">
-                    <div class="relative h-40 w-full rounded-t-md bg-gray-200 flex items-center justify-center text-gray-400">
-                        <i class="fa-solid fa-car-side text-3xl"></i>
-                    </div>
-                    <div class="flex flex-col px-3 gap-2">
-                        <span class="bg-[var(--secondary)]/30 px-2 rounded-xl font-bold text-sm self-start text-[var(--secondary)]">Vehicle Rental</span>
-                        <h2 class="font-bold">SUV with Driver</h2>
-                        <h2 class="text-sm">Location: Biratnagar</h2>
-                        <div class="flex justify-between items-center">
-                            <h2 class="font-bold">NRP 9,000 <span class="text-sm font-normal text-gray-500">/ day</span></h2>
-                            <span class="text-sm text-gray-500"><i class="fa-solid fa-star text-(--secondary)"></i> 4.4</span>
+                            <h2 class="font-bold leading-snug line-clamp-2 min-h-[2.75rem]">{{ $service['name'] }}</h2>
+
+                            <h2 class="text-sm text-gray-500">
+                                <i class="fa-solid fa-location-dot text-(--secondary)"></i> {{ $service['location'] }}
+                            </h2>
+
+                            <div class="flex flex-col leading-tight mt-1 min-h-[2.75rem] justify-end">
+                                @if (!empty($service['old_price']))
+                                    <span class="text-xs text-gray-400 line-through">{{ $service['old_price'] }}</span>
+                                @endif
+                                <h2 class="font-bold text-lg">{{ $service['price'] }} <span class="text-sm font-normal text-gray-500">/ {{ $service['unit'] }}</span></h2>
+                            </div>
+
+                            <a href="{{ route('service') }}"
+                            class="text-center border rounded-md px-2 py-1.5 font-semibold text-(--primary) hover:text-white hover:bg-black">
+                                View details
+                            </a>
                         </div>
-                        <a href="#" class="text-center border rounded-md px-2 py-1 font-semibold text-(--primary) hover:text-white hover:bg-black">View details</a>
                     </div>
-                </div>
+                @endforeach
             </div>
 
             {{-- Pagination (static) --}}

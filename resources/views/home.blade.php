@@ -54,42 +54,73 @@
                 Featured Listings
             </h1>
 
-            <div class="flex not-lg:grid-cols-2 gap-3">
-                <div class="not-lg:grid not-lg:grid-cols-2 flex gap-3">
-                    <div class="flex flex-col p-3 rounded-md gap-3 shadow-lg hover:scale-102 transition-transform duration-300">
-                        <img src="https://cf.bstatic.com/xdata/images/hotel/max1024x768/671180033.jpg?k=8afcdc084d2fd3fc0fe115f8758ad76c45c2becbbc06ae57bbef3de12c2098c8&o=" alt="" class="h-40 rounded-t-md">
-                        <div class="flex flex-col px-3 gap-2">
-                            <span class="bg-[var(--secondary)]/30 px-2 rounded-xl font-bold text-sm self-start text-[var(--secondary)]">Stay</span>
-                            <h2 class="font-bold">Temple Bell Boutique Hotel & Spa</h2>
+            <div class="flex not-lg:grid-cols-2 gap-3 ">
+                <div class="not-lg:grid not-lg:grid-cols-2 flex gap-3 ">
+                    <div class="shadow-lg p-2 rounded-lg lg:w-70 hover:scale-102">
+                        <div class="flex justify-center p-3">
+                            <img src="https://cf.bstatic.com/xdata/images/hotel/max1024x768/671180033.jpg?k=8afcdc084d2fd3fc0fe115f8758ad76c45c2becbbc06ae57bbef3de12c2098c8&o=" alt="" class="h-50">
+                        </div>
+                        <div class="flex flex-col gap-3">
+                            <span class="self-start bg-[var(--secondary)]/30 px-2 rounded-xl font-bold text-sm text-[var(--secondary)]">Stay</span>
+                            <h2 class="font-bold">Deluxe Double Room</h2>
                             <h2 class="text-sm">Location: Pokhara</h2>
-                            <h2 class="font-bold">Price: NRP 8490</h2>
+                            <h2 class="text-sm">Temple Bell Boutique Hotel & Spa</h2>
+                            <div class="flex justify-between items-center">
+                                <h2 class="font-bold">NRP 8,490</h2>
+
+                                <span class="text-sm text-gray-500"><i class="fa-solid fa-star text-(--secondary)"></i> 4.7</span>
+                            </div>
+                            <a href="{{route('service')}}" class="text-center border rounded-md px-2 py-1 font-semibold text-(--primary) hover:text-white hover:bg-black">View product</a>
                         </div>
                     </div>
-                    <div class="flex flex-col p-3 rounded-md gap-3 shadow-lg hover:scale-102 transition-transform duration-300">
-                        <img src="https://cf.bstatic.com/xdata/images/hotel/max1024x768/671180033.jpg?k=8afcdc084d2fd3fc0fe115f8758ad76c45c2becbbc06ae57bbef3de12c2098c8&o=" alt="" class="h-40 rounded-t-md">
-                        <div class="flex flex-col px-3 gap-2">
-                            <span class="bg-[var(--secondary)]/30 px-2 rounded-xl font-bold text-sm self-start text-[var(--secondary)]">Stay</span>
-                            <h2 class="font-bold">Temple Bell Boutique Hotel & Spa</h2>
-                            <h2 class="text-sm">Location: Pokhara</h2>
-                            <h2 class="font-bold">Price: NRP 8490</h2>
+
+                    <div class="shadow-lg p-2 rounded-lg lg:w-70 hover:scale-102">
+                        <div class="flex justify-center p-3">
+                            <img src="https://static.wixstatic.com/media/0634c1_adc3cd1184104650b2b242260be306a8~mv2.jpg/v1/fill/w_884,h_1104,fp_0.50_0.50,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/file.jpg" alt="" class="h-50">
+                        </div>
+                        <div class="flex flex-col gap-3">
+                            <span class="self-start bg-[var(--secondary)]/30 px-2 rounded-xl font-bold text-sm text-[var(--secondary)]">Clothing</span>
+                            <h2 class="font-bold">HUBA Neuroline Jacket - Grey</h2>
+                            <h2 class="text-sm">HUBA</h2>
+                            <div class="flex justify-between items-center">
+                                <h2 class="font-bold">NRP 4,100</h2>
+                                <span class="text-sm text-gray-500"><i class="fa-solid fa-star text-(--secondary)"></i> 4.7</span>
+                            </div>
+                            <a href="{{route('product')}}" class="text-center border rounded-md px-2 py-1 font-semibold text-(--primary) hover:text-white hover:bg-black">View product</a>
                         </div>
                     </div>
-                    <div class="flex flex-col p-3 rounded-md gap-3 shadow-lg hover:scale-102 transition-transform duration-300">
-                        <img src="https://cf.bstatic.com/xdata/images/hotel/max1024x768/671180033.jpg?k=8afcdc084d2fd3fc0fe115f8758ad76c45c2becbbc06ae57bbef3de12c2098c8&o=" alt="" class="h-40 rounded-t-md">
-                        <div class="flex flex-col px-3 gap-2">
-                            <span class="bg-[var(--secondary)]/30 px-2 rounded-xl font-bold text-sm self-start text-[var(--secondary)]">Stay</span>
-                            <h2 class="font-bold">Temple Bell Boutique Hotel & Spa</h2>
+
+                    <div class="shadow-lg p-2 rounded-lg lg:w-70 hover:scale-102">
+                        <div class="flex justify-center p-3">
+                            <img src="https://cf.bstatic.com/xdata/images/hotel/max1024x768/671180033.jpg?k=8afcdc084d2fd3fc0fe115f8758ad76c45c2becbbc06ae57bbef3de12c2098c8&o=" alt="" class="h-50">
+                        </div>
+                        <div class="flex flex-col gap-3">
+                            <span class="self-start bg-[var(--secondary)]/30 px-2 rounded-xl font-bold text-sm text-[var(--secondary)]">Stay</span>
+                            <h2 class="font-bold">Deluxe Double Room</h2>
                             <h2 class="text-sm">Location: Pokhara</h2>
-                            <h2 class="font-bold">Price: NRP 8490</h2>
+                            <h2 class="text-sm">Temple Bell Boutique Hotel & Spa</h2>
+                            <div class="flex justify-between items-center">
+                                <h2 class="font-bold">NRP 8,490</h2>
+
+                                <span class="text-sm text-gray-500"><i class="fa-solid fa-star text-(--secondary)"></i> 4.7</span>
+                            </div>
+                            <a href="{{route('product')}}" class="text-center border rounded-md px-2 py-1 font-semibold text-(--primary) hover:text-white hover:bg-black">View product</a>
                         </div>
                     </div>
-                    <div class="flex flex-col p-3 rounded-md gap-3 shadow-lg hover:scale-102 transition-transform duration-300">
-                        <img src="https://cf.bstatic.com/xdata/images/hotel/max1024x768/671180033.jpg?k=8afcdc084d2fd3fc0fe115f8758ad76c45c2becbbc06ae57bbef3de12c2098c8&o=" alt="" class="h-40 rounded-t-md">
-                        <div class="flex flex-col px-3 gap-2">
-                            <span class="bg-[var(--secondary)]/30 px-2 rounded-xl font-bold text-sm self-start text-[var(--secondary)]">Stay</span>
-                            <h2 class="font-bold">Temple Bell Boutique Hotel & Spa</h2>
-                            <h2 class="text-sm">Location: Pokhara</h2>
-                            <h2 class="font-bold">Price: NRP 8490</h2>
+
+                    <div class="shadow-lg p-2 rounded-lg lg:w-70 hover:scale-102">
+                        <div class="flex justify-center p-3">
+                            <img src="https://api.laliformulations.com/media/products/IMG_8066.webp" alt="" class="h-50">
+                        </div>
+                        <div class="flex flex-col gap-4">
+                            <span class="self-start bg-[var(--secondary)]/30 px-2 rounded-xl font-bold text-sm text-[var(--secondary)]">Beauty & care</span>
+                            <h2 class="font-bold">Sea Ya! Pores Glacial Marine Clay Mask</h2>
+                            <h2 class="text-sm">LALI</h2>
+                            <div class="flex justify-between items-center">
+                                <h2 class="font-bold">NRP 1,500</h2>
+                                <span class="text-sm text-gray-500"><i class="fa-solid fa-star text-(--secondary)"></i> 4.7</span>
+                            </div>
+                            <a href="{{route('product')}}" class="text-center border rounded-md px-2 py-1 font-semibold text-(--primary) hover:text-white hover:bg-black">View product</a>
                         </div>
                     </div>
                 </div>
