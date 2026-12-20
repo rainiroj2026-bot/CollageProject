@@ -12,9 +12,9 @@
 
     // MORE FROM THIS PROVIDER. Set 'image' to a URL, or leave null to show an icon.
     $related = [
-        ['name' => 'Super Deluxe Room', 'price' => 'NRP 5,990',  'rating' => '4.5', 'image' => 'https://www.templebellnepal.com/media/rooms/super-deluxe/super-deluxe-mural-01-1440.avif'],
-        ['name' => 'Suite Room',         'price' => 'NRP 12,500', 'rating' => '4.8', 'image' => 'https://www.templebellnepal.com/media/rooms/suite/suite-2026-02-1440.avif'],
-        ['name' => 'Family Room, Mountain View',       'price' => 'NRP 9,990',  'rating' => '4.7', 'image' => 'https://static.bookstaygo.com/proxy/tapi/lodging/5000000/4570000/4565800/4565706/f9062639.jpg?w=828&webp.quality=75&format=webp&scale=down&mode=crop'],
+        ['name' => 'Super Deluxe Room', 'price' => 'NRP 12,990',  'rating' => '4.7', 'image' => 'https://www.templebellnepal.com/media/rooms/super-deluxe/super-deluxe-mural-01-1440.avif'],
+        ['name' => 'Suite Room',         'price' => 'NRP 9,500', 'rating' => '4.8', 'image' => 'https://www.templebellnepal.com/media/rooms/suite/suite-2026-02-1440.avif'],
+        ['name' => 'Family Room, Mountain View',       'price' => 'NRP 9,990',  'rating' => '4.9', 'image' => 'https://static.bookstaygo.com/proxy/tapi/lodging/5000000/4570000/4565800/4565706/f9062639.jpg?w=828&webp.quality=75&format=webp&scale=down&mode=crop'],
         ['name' => 'Spa Package',          'price' => 'NRP 3,500',  'rating' => '4.6', 'image' => 'https://www.templebellnepal.com/media/wellness/spa/spa-hotstone-01-960.avif'],
     ];
 @endphp

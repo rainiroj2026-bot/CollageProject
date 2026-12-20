@@ -1,6 +1,40 @@
 {{-- resources/views/feed.blade.php --}}
 {{-- Static frontend demo: no controller, no database, no like/comment logic. --}}
 
+@php
+    $posts = [
+        [
+            'url' => route('serviceprofile'),
+            'name' => 'Temple Bell Boutique Hotel & Spa',
+            'time' => 'Service provider .13 hours ago',
+            'text' => 'Deluxe Double Room is designed to provide a relaxing &amp; comfortable   stay, featuring twin beds
+            with soft linens &amp; pillows for a restful sleep. A cosy living area with warm lighting offers the perfect spot to unwind.',
+            'image' => 'https://www.templebellnepal.com/media/rooms/deluxe-double/deluxe-double-2026-01-2048.avif',
+        ],
+        [
+            'url' => route('sellerprofile'),
+            'name' => 'Oliz Store',
+            'time' => 'Seller .5 hours ago',
+            'text' => 'Back in stock! 🔥 Nothing Phone (3a) in white is available again for NRP 52,000, and the CMF Watch Pro 2 is now NRP 11,999. Limited units, so message us or visit the store in Kathmandu to reserve yours. Delivery available across Nepal. 📦',
+            'image' => 'https://cdn.shopify.com/s/files/1/0585/2479/5086/files/0000s_0004_Phone-3a-white.png?v=1753757233&width=288&height=288&crop=center',
+        ],
+        [
+            'url' => 'null',
+            'name' => 'Royal Enfield Himalayan 411',
+            'time' => 'Seller .3 hours ago',
+            'text' => 'Now available for rent: Royal Enfield Himalayan 411 in Kathmandu for NRP 2,100 per day. Rated 4.6 by riders. Message us to book your dates.',
+            'image' => 'https://th.bing.com/th/id/OIP.Fzpe2EPimQiQmwpu2MhUIAHaE8?w=275&h=183&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3',
+        ],
+        [
+            'url' => route('sellerprofile'),
+            'name' => 'Oliz Store',
+            'time' => 'Seller .5 hours ago',
+            'text' => 'New arrival: Nothing Ear with 45dB hybrid noise cancellation and up to 40.5 hours of playback with the case. Now available for NRP 23,000.',
+            'image' => 'https://cdn2.blanxer.com/uploads/682feff88c633f25b4c7ce32/product_image-nothing-ear-white-9382.webp',
+        ],
+    ];
+@endphp
+
 <x-frontend-layout>
 
     {{-- Page title --}}
@@ -19,139 +53,44 @@
         <div class="lg:col-span-2 flex flex-col gap-5">
 
             {{-- Post 1: service provider --}}
-            <a href="{{route('serviceprofile')}}">
-                <div class="shadow-lg rounded-md">
-                    <div class="flex px-3 justify-between items-center">
-                        <div class="flex items-center gap-2 m-2">
-                            <div class="h-10 w-10 rounded-full bg-(--primary) text-white flex items-center justify-center font-bold">TB</div>
-                            <div>
-                                <h2 class="font-semibold">Temple Bell Boutique Hotel &amp; Spa</h2>
-                                <h2 class="text-sm text-gray-500">Service Provider &middot; 2 hours ago</h2>
+            @foreach ($posts as $post)
+                    <div class="shadow-lg rounded-md">
+                        <div class="flex px-3 justify-between items-center">
+                            <div class="flex items-center gap-2 m-2">
+                                <div class="h-10 w-10 rounded-full bg-(--primary) text-white flex items-center justify-center font-bold">TB</div>
+                                <div>
+                                    <h2 class="font-semibold">{{$post['name']}}</h2>
+                                    <h2 class="text-sm text-gray-500">{{$post['time']}}</h2>
+                                </div>
+                            </div>
+                            <button type="button" class="border rounded-md px-3 py-1 text-sm font-semibold text-(--primary) hover:text-white hover:bg-black">Follow</button>
+                        </div>
+
+                        <div class="p-3 flex flex-col gap-3">
+                            <h3>
+                                {{$post['text']}}
+                            </h3>
+                            <div class="h-64 w-full rounded-md bg-gray-100 flex items-center justify-center text-gray-300 overflow-hidden">
+                                @if ($post['image'])
+                                    <img src="{{ $post['image'] }}" alt="" class="h-full w-full object-contain">
+                                @else
+                                    <i class="fa-solid {{ $post['icon'] }} text-6xl"></i>
+                                @endif
                             </div>
                         </div>
-                        <button type="button" class="border rounded-md px-3 py-1 text-sm font-semibold text-(--primary) hover:text-white hover:bg-black">Follow</button>
-                    </div>
 
-                    <div class="p-3 flex flex-col gap-3">
-                        <h3>
-                            Deluxe Double Room is designed to provide a relaxing &amp; comfortable stay, featuring twin beds
-                            with soft linens &amp; pillows for a restful sleep. A cosy living area with warm lighting offers
-                            the perfect spot to unwind.
-                        </h3>
-                        <div class="h-72 w-full rounded-md bg-gray-200 flex items-center justify-center text-gray-400">
-                            <i class="fa-solid fa-bed text-6xl"></i>
-                        </div>
-                    </div>
-
-                    <div class="flex justify-between items-center px-5 pb-4 text-sm">
-                        <div class="flex gap-5 text-gray-500">
-                            <button type="button" class="hover:text-(--secondary)"><i class="fa-regular fa-heart"></i> Like</button>
-                            <button type="button" class="hover:text-(--secondary)"><i class="fa-regular fa-comment"></i> Comment</button>
-                            <button type="button" class="hover:text-(--secondary)"><i class="fa-solid fa-share"></i> Share</button>
-                        </div>
-                        <a href="#" class="font-semibold text-(--secondary) hover:text-black">View profile</a>
-                    </div>
-                </div>
-            </a>
-
-            {{-- Post 2: marketplace seller --}}
-            <a href="{{route('sellerprofile')}}">
-                <div class="shadow-lg rounded-md">
-                    <div class="flex px-3 justify-between items-center">
-                        <div class="flex items-center gap-2 m-2">
-                            <div class="h-10 w-10 rounded-full bg-(--secondary) text-white flex items-center justify-center font-bold">TH</div>
-                            <div>
-                                <h2 class="font-semibold">Tech Hub Nepal</h2>
-                                <h2 class="text-sm text-gray-500">Marketplace seller &middot; 5 hours ago</h2>
+                        <div class="flex justify-between items-center px-5 pb-4 text-sm">
+                            <div class="flex gap-5 text-gray-500">
+                                <button type="button" class="hover:text-(--secondary)"><i class="fa-regular fa-heart"></i> Like</button>
+                                <button type="button" class="hover:text-(--secondary)"><i class="fa-regular fa-comment"></i> Comment</button>
+                                <button type="button" class="hover:text-(--secondary)"><i class="fa-solid fa-share"></i> Share</button>
                             </div>
-                        </div>
-                        <button type="button" class="border rounded-md px-3 py-1 text-sm font-semibold text-(--primary) hover:text-white hover:bg-black">Follow</button>
-                    </div>
-
-                    <div class="p-3 flex flex-col gap-3">
-                        <h3>
-                            New arrival: Wireless Earbuds Pro with noise cancellation and up to 24 hours of playback with
-                            the charging case. Now available for NRP 4,990.
-                        </h3>
-                        <div class="h-72 w-full rounded-md bg-gray-200 flex items-center justify-center text-gray-400">
-                            <i class="fa-solid fa-headphones text-6xl"></i>
+                            <a href="{{$post['url']}}" class="font-semibold text-(--secondary) hover:text-black">View profile</a>
                         </div>
                     </div>
+            @endforeach
 
-                    <div class="flex justify-between items-center px-5 pb-4 text-sm">
-                        <div class="flex gap-5 text-gray-500">
-                            <button type="button" class="hover:text-(--secondary)"><i class="fa-regular fa-heart"></i> Like</button>
-                            <button type="button" class="hover:text-(--secondary)"><i class="fa-regular fa-comment"></i> Comment</button>
-                            <button type="button" class="hover:text-(--secondary)"><i class="fa-solid fa-share"></i> Share</button>
-                        </div>
-                        <a href="#" class="font-semibold text-(--secondary) hover:text-black">View profile</a>
-                    </div>
-                </div>
-            </a>
 
-            {{-- Post 3: marketplace seller --}}
-            <div class="shadow-lg rounded-md">
-                <div class="flex px-3 justify-between items-center">
-                    <div class="flex items-center gap-2 m-2">
-                        <div class="h-10 w-10 rounded-full bg-(--primary) text-white flex items-center justify-center font-bold">HC</div>
-                        <div>
-                            <h2 class="font-semibold">Himal Crafts</h2>
-                            <h2 class="text-sm text-gray-500">Marketplace seller &middot; Yesterday</h2>
-                        </div>
-                    </div>
-                    <button type="button" class="border rounded-md px-3 py-1 text-sm font-semibold text-(--primary) hover:text-white hover:bg-black">Follow</button>
-                </div>
-
-                <div class="p-3 flex flex-col gap-3">
-                    <h3>
-                        Our handwoven Dhaka topis are back in stock. Each piece is made by local weavers in Kathmandu.
-                    </h3>
-                    <div class="h-72 w-full rounded-md bg-gray-200 flex items-center justify-center text-gray-400">
-                        <i class="fa-solid fa-hat-cowboy text-6xl"></i>
-                    </div>
-                </div>
-
-                <div class="flex justify-between items-center px-5 pb-4 text-sm">
-                    <div class="flex gap-5 text-gray-500">
-                        <button type="button" class="hover:text-(--secondary)"><i class="fa-regular fa-heart"></i> Like</button>
-                        <button type="button" class="hover:text-(--secondary)"><i class="fa-regular fa-comment"></i> Comment</button>
-                        <button type="button" class="hover:text-(--secondary)"><i class="fa-solid fa-share"></i> Share</button>
-                    </div>
-                    <a href="#" class="font-semibold text-(--secondary) hover:text-black">View profile</a>
-                </div>
-            </div>
-
-            {{-- Post 4: service provider --}}
-            <div class="shadow-lg rounded-md">
-                <div class="flex px-3 justify-between items-center">
-                    <div class="flex items-center gap-2 m-2">
-                        <div class="h-10 w-10 rounded-full bg-(--secondary) text-white flex items-center justify-center font-bold">CS</div>
-                        <div>
-                            <h2 class="font-semibold">Chitwan Safari Co.</h2>
-                            <h2 class="text-sm text-gray-500">Service Provider &middot; 2 days ago</h2>
-                        </div>
-                    </div>
-                    <button type="button" class="border rounded-md px-3 py-1 text-sm font-semibold text-(--primary) hover:text-white hover:bg-black">Follow</button>
-                </div>
-
-                <div class="p-3 flex flex-col gap-3">
-                    <h3>
-                        Our 3-day jungle safari package is open for bookings. Includes stay, meals and guided walks.
-                    </h3>
-                    <div class="h-72 w-full rounded-md bg-gray-200 flex items-center justify-center text-gray-400">
-                        <i class="fa-solid fa-tree text-6xl"></i>
-                    </div>
-                </div>
-
-                <div class="flex justify-between items-center px-5 pb-4 text-sm">
-                    <div class="flex gap-5 text-gray-500">
-                        <button type="button" class="hover:text-(--secondary)"><i class="fa-regular fa-heart"></i> Like</button>
-                        <button type="button" class="hover:text-(--secondary)"><i class="fa-regular fa-comment"></i> Comment</button>
-                        <button type="button" class="hover:text-(--secondary)"><i class="fa-solid fa-share"></i> Share</button>
-                    </div>
-                    <a href="#" class="font-semibold text-(--secondary) hover:text-black">View profile</a>
-                </div>
-            </div>
         </div>
 
         {{-- Sidebar --}}
