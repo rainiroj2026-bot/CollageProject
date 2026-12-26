@@ -31,3 +31,6 @@ Route::get('/serviceprofile', [Product_service::class, 'serviceprofile'])
 
 Route::get('/sellerprofile', [Product_service::class, ('sellerprofile')])
     ->name('sellerprofile');
+
+Route::get('/electronic-airbuds&audio', [Navlinkscontroller::class, 'marketplacecategory'])
+    ->name('airbuds');

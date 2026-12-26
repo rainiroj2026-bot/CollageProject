@@ -21,4 +21,8 @@ class Navlinkscontroller extends Controller
     public function feed(){
         return view('feed');
     }
+
+    public function marketplacecategory(){
+        return view('marketplacecategory');
+    }
 }

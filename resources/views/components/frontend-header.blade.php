@@ -1,5 +1,4 @@
 <!DOCTYPE html>
-<title>Reach Network</title>
 <style>
 
 </style>
@@ -14,13 +13,13 @@
                 <div class="lg:p-5 lg:px-20 flex lg:gap-3 items-center">
 
                     <img
-                        src="{{asset('photos/R&N_logo.png')}}"
-                        alt="RN logo"
+                        src="{{asset('photos/SNLOGO.png')}}"
+                        alt="SN logo"
                         class="w-14 h-14 p-2 lg:w-16 lg:h-16 object-contain"
                     >
 
                     <h1 class="lg:text-xl font-bold text-(--primary)">
-                        Reach Network
+                        Service Network
                     </h1>
 
                 </div>

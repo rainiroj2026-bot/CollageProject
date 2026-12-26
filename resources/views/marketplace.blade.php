@@ -6,7 +6,7 @@
     // Set a sub-category 'image' to a URL or asset('images/...'); null shows the icon.
     $categories = [
         [
-            'name' => 'Electronics', 'link' => '#electronics',
+            'name' => 'Electronics', 'link' => route('airbuds'),
             'items' => [
                 ['label' => 'Earbuds & audio', 'icon' => 'fa-headphones',   'image' => null],
                 ['label' => 'Phones',          'icon' => 'fa-mobile-screen', 'image' => null],
