@@ -71,7 +71,7 @@
             'location' => 'Pokhara', 'price' => 'NRP 3,100', 'unit' => null, 'rating' => '4.6',
             'image' => 'https://q-xx.bstatic.com/xdata/images/xphoto/max1200/762356447.webp?k=40f6628347864987ca5f7525f6165c798ded368f678c10e3153323de77e284ee&o=',
         ],
-        
+
     ];
 
     // Group services by category so each category gets its own section (and a working anchor link).
@@ -86,7 +86,7 @@
             <a href="{{ route('home') }}" class="hover:text-(--secondary)">Home</a> / Services
         </p>
         <h1 class="font-bold text-2xl">Services</h1>
-        <h2 class="text-gray-500">Book stays, rentals, attractions and more from local providers on Reach Network.</h2>
+        <h2 class="text-gray-500">Book stays, rentals, attractions and more from local providers on Service Network.</h2>
     </section>
 
     {{-- Browse by category --}}
@@ -163,7 +163,7 @@
     <section class="w-full p-4 sm:p-12 flex flex-col">
         <div class="bg-[var(--secondary)] w-full rounded-xl flex justify-between">
             <div class="flex flex-col justify-center p-6">
-                <h1 class="font-bold text-2xl text-white">Offer a service on Reach Network.</h1>
+                <h1 class="font-bold text-2xl text-white">Offer a service on Service Network.</h1>
                 <h2 class="text-white">Join as a service provider and reach travellers and customers.</h2>
             </div>
             <form action="" class="p-4 items-center flex">

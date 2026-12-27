@@ -16,12 +16,12 @@
             <div class="col-span-1">
                 <div class="flex items-center">
                     <img
-                        src="{{asset('photos/R&N_logo.png')}}"
+                        src="{{asset('photos/SNLOGO.png')}}"
                         alt="RN logo"
                         class="w-14 h-14 p-2 lg:w-16 lg:h-16 object-contain"
                     >
                     <h1 class="lg:text-xl p-2 font-bold text-white">
-                        Reach Network
+                        Service Network
                     </h1>
                 </div>
                 <div class="flex px-3">

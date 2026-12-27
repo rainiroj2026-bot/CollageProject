@@ -280,7 +280,7 @@
                         Join as seller or service provider and expand your business.
                     </h1>
                     <h2 class="text-white ">
-                        Pick a role for your business and join in with RN.
+                        Pick a role for your business and join in with SN.
                     </h2>
                 </div>
             </div>

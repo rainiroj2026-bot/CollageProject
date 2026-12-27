@@ -8,37 +8,37 @@
         [
             'name' => 'Electronics', 'link' => route('airbuds'),
             'items' => [
-                ['label' => 'Earbuds & audio', 'icon' => 'fa-headphones',   'image' => null],
-                ['label' => 'Phones',          'icon' => 'fa-mobile-screen', 'image' => null],
-                ['label' => 'Watches',         'icon' => 'fa-clock',         'image' => null],
-                ['label' => 'Accessories',     'icon' => 'fa-plug',          'image' => null],
+                ['label' => 'Earbuds & audio', 'icon' => 'fa-headphones',   'image' => 'https://tse3.mm.bing.net/th/id/OIP.1rjL8_OVYpTvKVjq3ov8sQHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3'],
+                ['label' => 'Phones',          'icon' => 'fa-mobile-screen', 'image' => 'https://th.bing.com/th?id=OIF.1ROsnpNKprhEA%2buEZrqLzQ&w=198&h=255&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3'],
+                ['label' => 'Watches',         'icon' => 'fa-clock',         'image' => 'https://th.bing.com/th/id/OIF.0nx6HA4UtpW3IUuWr93OXA?w=193&h=193&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3'],
+                ['label' => 'Accessories',     'icon' => 'fa-plug',          'image' => 'https://th.bing.com/th/id/OIP.p1MLW42eFASsruzb2wX6HgHaEK?w=297&h=180&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3'],
             ],
         ],
         [
             'name' => 'Clothing', 'link' => '#clothing',
             'items' => [
-                ['label' => 'Jackets',  'icon' => 'fa-vest',          'image' => null],
-                ['label' => 'T-shirts', 'icon' => 'fa-shirt',         'image' => null],
-                ['label' => 'Shoes',    'icon' => 'fa-shoe-prints',   'image' => null],
-                ['label' => 'Caps',     'icon' => 'fa-hat-cowboy',    'image' => null],
+                ['label' => 'Jackets',  'icon' => 'fa-vest',          'image' => 'https://th.bing.com/th/id/OIP.PF-OmR9lT_Him1BlLe6x2gHaHa?w=197&h=197&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3'],
+                ['label' => 'T-shirts', 'icon' => 'fa-shirt',         'image' => 'https://th.bing.com/th/id/OIP.6ylk-Cbr8HG_gxSq0C0_cAHaJo?w=135&h=180&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3'],
+                ['label' => 'Shoes',    'icon' => 'fa-shoe-prints',   'image' => 'https://th.bing.com/th/id/OIF.3nonEysinCj00g5mzfLyMw?w=198&h=164&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3'],
+                ['label' => 'Caps',     'icon' => 'fa-hat-cowboy',    'image' => 'https://th.bing.com/th/id/OIP.YgRneNuj686mID_eEjyvhwHaHa?w=170&h=180&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3'],
             ],
         ],
         [
             'name' => 'Beauty & care', 'link' => '#beauty-care',
             'items' => [
-                ['label' => 'Skincare',  'icon' => 'fa-pump-soap',   'image' => null],
-                ['label' => 'Face masks', 'icon' => 'fa-face-smile',  'image' => null],
-                ['label' => 'Hair care', 'icon' => 'fa-scissors',    'image' => null],
-                ['label' => 'Perfume',   'icon' => 'fa-spray-can',   'image' => null],
+                ['label' => 'Skincare',  'icon' => 'fa-pump-soap',   'image' => 'https://th.bing.com/th/id/OIP.7s-45LqqKVBoCD6NOT7TiwHaDt?w=339&h=175&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3'],
+                ['label' => 'Face masks', 'icon' => 'fa-face-smile',  'image' => 'https://th.bing.com/th?q=Face+Mask+for+Skin&w=120&h=120&c=1&rs=1&qlt=70&r=0&o=7&cb=1&dpr=1.5&pid=InlineBlock&rm=3&mkt=en-GB&cc=GB&setlang=en&adlt=strict&t=1&mw=247'],
+                ['label' => 'Hair care', 'icon' => 'fa-scissors',    'image' => 'https://th.bing.com/th/id/OIP.IFOMwys6BoY6CuQ9jBiT8gHaHa?w=162&h=180&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3'],
+                ['label' => 'Perfume',   'icon' => 'fa-spray-can',   'image' => 'https://th.bing.com/th/id/OIP.Ywko9YCgvwp7cgkQ-bn5JgHaHa?w=192&h=192&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3'],
             ],
         ],
         [
             'name' => 'Home & kitchen', 'link' => '#home-kitchen',
             'items' => [
-                ['label' => 'Appliances', 'icon' => 'fa-blender',     'image' => null],
-                ['label' => 'Cookware',   'icon' => 'fa-kitchen-set', 'image' => null],
-                ['label' => 'Decor',      'icon' => 'fa-couch',       'image' => null],
-                ['label' => 'Lighting',   'icon' => 'fa-lightbulb',   'image' => null],
+                ['label' => 'Appliances', 'icon' => 'fa-blender',     'image' => 'https://th.bing.com/th/id/OIP.ciqd08q1cPZ4unjlOYtE0gHaEf?w=260&h=180&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3'],
+                ['label' => 'Cookware',   'icon' => 'fa-kitchen-set', 'image' => 'https://th.bing.com/th/id/OIP.RP-7PxPLCZFrnfl0518gAQHaE8?w=300&h=200&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3'],
+                ['label' => 'Decor',      'icon' => 'fa-couch',       'image' => 'https://th.bing.com/th/id/OIP.OHTqIXjMVVHWt6C-UwezQAHaJl?w=198&h=257&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3'],
+                ['label' => 'Lighting',   'icon' => 'fa-lightbulb',   'image' => 'https://th.bing.com/th/id/OIP.PJnp--XjmSzC993hWFJHRgHaHa?w=195&h=195&c=7&r=0&o=7&dpr=1.5&pid=1.7&rm=3'],
             ],
         ],
         [
@@ -121,7 +121,7 @@
             <a href="{{ route('home') }}" class="hover:text-(--secondary)">Home</a> / Market place
         </p>
         <h1 class="font-bold text-2xl">Market place</h1>
-        <h2 class="text-gray-500">Shop products from local sellers on Reach Network.</h2>
+        <h2 class="text-gray-500">Shop products from local sellers on Service Network.</h2>
     </section>
 
     {{-- Shop by category --}}
@@ -198,7 +198,7 @@
     <section class="w-full p-4 sm:p-12 flex flex-col">
         <div class="bg-[var(--secondary)] w-full rounded-xl flex justify-between">
             <div class="flex flex-col justify-center p-6">
-                <h1 class="font-bold text-2xl text-white">Sell your products on Reach Network.</h1>
+                <h1 class="font-bold text-2xl text-white">Sell your products on Service Network.</h1>
                 <h2 class="text-white">Create a seller account and reach customers across Nepal.</h2>
             </div>
             <form action="" class="p-4 items-center flex">
